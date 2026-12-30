@@ -397,3 +397,10 @@ body{background:#f4f4f4;color:#171717}
  .branch-week-clean-row{grid-template-columns:31px minmax(40px,1fr) 22px;gap:9px}
 }
 @media(prefers-reduced-motion:reduce){.branch-week-clean-track i{transition:none}}
+
+/* Ajuste dos indicadores do painel admin em telas estreitas */
+@media(max-width:760px){
+  .admin-stats-grid .stat-card{min-width:0;padding:11px 8px;overflow:hidden}
+  .admin-stats-grid .stat-value{font-size:clamp(14px,3.6vw,17px);letter-spacing:-.6px;white-space:nowrap;max-width:100%}
+  .admin-stats-grid .stat-label,.admin-stats-grid .stat-detail{overflow-wrap:anywhere}
+}
